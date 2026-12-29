@@ -1,2 +1,90 @@
-# adaptive-pam4-serdes
-Design and characterization of an adaptive PAM4 SerDes receiver to investigate comparator mismatch, signal integrity, and bit error rate mitigation through automatic decision-threshold calibration.
+# Adaptive PAM4 SerDes Receiver Design and Characterization
+
+**Jackson Otto | Mixed Signal IC Design & Verification**
+
+![Status](https://img.shields.io/badge/Status-In%20Development-blue)
+![MATLAB](https://img.shields.io/badge/MATLAB-Simulation-orange)
+![Focus](https://img.shields.io/badge/Focus-Mixed--Signal%20IC%20Design-green)
+
+## Overview
+
+This project investigates adaptive decision-threshold calibration
+for high-speed PAM4 SerDes receivers subject to channel impairments,
+electrical noise, and manufacturing-induced comparator mismatch.
+
+A behavioral communication system will be developed in MATLAB
+to evaluate receiver performance under varying operating conditions.
+Selected circuit components will subsequently be investigated
+through transistor-level simulation and digital hardware verification.
+
+## Motivation
+
+PAM4 signaling increases data throughput by encoding two bits per
+symbol. However, the reduced separation between adjacent voltage
+levels increases susceptibility to noise and receiver offset.
+
+This project investigates whether adaptive calibration can improve
+receiver reliability while reducing sensitivity to manufacturing
+variations.
+
+## Research Question
+
+To what extent can adaptive decision-threshold calibration improve
+bit error rate and simulated manufacturing yield in high-speed
+PAM4 receivers?
+
+## Design Objectives
+
+- Develop a 112 Gbps behavioral PAM4 communication model.
+- Compare NRZ and PAM4 signaling under equivalent channel conditions.
+- Characterize the effects of noise, bandwidth limitations, and jitter.
+- Investigate comparator mismatch through Monte Carlo simulation.
+- Develop and evaluate adaptive threshold calibration algorithms.
+- Implement and verify selected digital components in SystemVerilog.
+- Characterize selected analog circuit blocks in CMOS.
+
+## Preliminary Design Specifications
+
+| Parameter | Target |
+|---|---|
+| Behavioral Data Rate | 112 Gbps |
+| Modulation | Gray-coded PAM4 |
+| Symbol Rate | 56 Gbaud |
+| Unit Interval | 17.857 ps |
+| Nominal Voltage Swing | 900 mV |
+| Decision Thresholds | 150, 450, 750 mV |
+| Initial Samples per Symbol | 100 |
+| Initial Test Sequence | 100,000 bits |
+| Analog Technology | 120 nm CMOS |
+
+The behavioral data rate is independent of the maximum achievable
+operating frequency of the transistor-level implementation.
+
+## Development Roadmap
+
+- [x] Define project scope and preliminary specifications
+- [ ] Develop MATLAB behavioral transmitter
+- [ ] Implement PAM4 receiver and decoder
+- [ ] Establish automated verification tests
+- [ ] Model channel impairments
+- [ ] Generate eye diagrams
+- [ ] Characterize bit error rate
+- [ ] Implement adaptive threshold calibration
+- [ ] Perform Monte Carlo analysis
+- [ ] Develop SystemVerilog implementation
+- [ ] Design transistor-level circuit components
+- [ ] Complete technical documentation
+
+## Planned Development Tools
+
+| Tool | Application |
+|---|---|
+| MATLAB | Behavioral modeling and signal processing |
+| SystemVerilog | Digital design and verification |
+| Cadence Virtuoso | Analog integrated circuit design |
+| Git | Version control |
+
+## Results
+
+Experimental results and performance comparisons will be
+documented as each development milestone is completed.
