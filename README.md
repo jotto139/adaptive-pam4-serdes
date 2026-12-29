@@ -43,6 +43,44 @@ PAM4 receivers?
 - Implement and verify selected digital components in SystemVerilog.
 - Characterize selected analog circuit blocks in CMOS.
 
+## System Architecture
+
+```mermaid
+flowchart TD
+    subgraph TX[Transmitter]
+        A[Binary Data Generator] --> B[Serializer]
+        B --> C[Gray-Coded PAM4 Encoder]
+        C --> D[Transmitter DAC]
+    end
+
+    subgraph CH[Communication Channel]
+        D --> E[Bandwidth-Limited Channel]
+        E --> F[Noise and Timing Impairments]
+    end
+
+    subgraph RX[Receiver]
+        F --> G[Equalizer]
+        G --> H[Comparator Bank]
+        H --> I[PAM4 Decoder]
+        I --> J[Deserializer]
+    end
+
+    subgraph CAL[Calibration and Verification]
+        J --> K[Bit Error Rate Analysis]
+        K --> L[Adaptive Threshold Controller]
+        L -.-> H
+    end
+```
+
+The transmitter converts parallel binary data into a serialized
+PAM4 waveform. The communication channel introduces bandwidth
+limitations, noise, and timing impairments.
+
+The receiver reconstructs the transmitted data using equalization
+and amplitude-based decision thresholds. An adaptive calibration
+controller adjusts receiver thresholds based on training sequence
+performance.
+
 ## Preliminary Design Specifications
 
 | Parameter | Target |
