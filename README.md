@@ -126,3 +126,7 @@ operating frequency of the transistor-level implementation.
 
 Experimental results and performance comparisons will be
 documented as each development milestone is completed.
+
+## Engineering Documentation
+
+- [Design Decisions and Engineering Rationale](docs/design_decisions.md)
