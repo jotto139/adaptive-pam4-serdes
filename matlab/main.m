@@ -180,7 +180,7 @@ hold off;
 
 %% Export Simulation Figures
 
-figureDir = fullfile('..', 'results', 'figures');
+figureDir = fullfile('..', 'results', 'figures', 'Baseline');
 
 if ~exist(figureDir, 'dir')
     mkdir(figureDir);
@@ -197,3 +197,39 @@ exportgraphics(figure(2), ...
 exportgraphics(figure(3), ...
     fullfile(figureDir, 'receiver_sampling.png'), ...
     'Resolution', 300);
+
+%% Eye Diagram Characterization
+
+numTraces = 300;
+
+eyeFig = figure('Color', 'w', ...
+    'Position', [100 100 1500 500]);
+
+tiledlayout(1,3, ...
+    'TileSpacing', 'compact', ...
+    'Padding', 'compact');
+
+nexttile;
+
+plotEye(txSignal, samplesPerSymbol, ...
+    numTraces, 'Ideal PAM4');
+
+nexttile;
+
+plotEye(filteredSignal, samplesPerSymbol, ...
+    numTraces, '20 GHz Channel');
+
+nexttile;
+
+plotEye(rxSignal, samplesPerSymbol, ...
+    numTraces, '20 GHz Channel + AWGN');
+
+sgtitle('112 Gbps PAM4 Eye Diagram Characterization', ...
+    'FontSize', 16, 'FontWeight', 'bold');
+
+%% Export Eye Diagram
+
+exportgraphics(eyeFig, ...
+    fullfile(figureDir, 'eye_comparison.png'), ...
+    'Resolution', 300);
+
