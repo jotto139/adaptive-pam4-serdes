@@ -1,0 +1,28 @@
+# MATLAB temporary and backup files
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+
+# Cadence Virtuoso temporary files
+*.cdslck
+*.log
+*.log.*
+*.history
+
+# Cadence simulation output
+psf/
+psfbin/
+simulation/
+spectre.out
+
+# Local Cadence configuration
+cds.lib
+.cdsinit
+.cdsenv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
