@@ -72,7 +72,7 @@ PAM4 receivers?
 - Implement and verify selected digital components in SystemVerilog.
 - Characterize selected analog circuit blocks in CMOS.
 
-## System Architecture
+## Proposed System Architecture
 
 ```mermaid
 flowchart TD
