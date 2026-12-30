@@ -12,10 +12,39 @@ This project investigates adaptive decision-threshold calibration
 for high-speed PAM4 SerDes receivers subject to channel impairments,
 electrical noise, and manufacturing-induced comparator mismatch.
 
-A behavioral communication system will be developed in MATLAB
-to evaluate receiver performance under varying operating conditions.
-Selected circuit components will subsequently be investigated
-through transistor-level simulation and digital hardware verification.
+A behavioral communication system has been implemented
+in MATLAB to evaluate receiver performance under
+controlled channel impairments. Future development
+will investigate adaptive threshold calibration,
+transistor-level simulation, and digital hardware
+verification.
+
+## Current Results
+
+The initial MATLAB behavioral model has been implemented
+and evaluated under ideal and bandwidth-limited channel
+conditions.
+
+![PAM4 Eye Diagram Comparison](/results/figures/Baseline/eye_comparison.png)
+
+### Baseline Receiver Performance
+
+| Metric | Ideal Link | 20 GHz Channel + AWGN |
+|---|---:|---:|
+| Data Rate | 112 Gbps | 112 Gbps |
+| Transmitted Bits | 100,000 | 100,000 |
+| Bit Errors | 0 | 774 |
+| BER | 0 observed | 7.74e-3 |
+| SER | 0 observed | 1.548e-2 |
+
+The initial characterization demonstrates the effects
+of bandwidth limitations and additive noise on PAM4
+eye opening and receiver performance.
+
+Adaptive threshold calibration and comparator mismatch
+characterization are the next development milestones.
+
+[View Full Baseline Characterization](docs/baseline_results.md)
 
 ## Motivation
 
@@ -101,12 +130,13 @@ operating frequency of the transistor-level implementation.
 ## Development Roadmap
 
 - [x] Define project scope and preliminary specifications
-- [ ] Develop MATLAB behavioral transmitter
-- [ ] Implement PAM4 receiver and decoder
+- [x] Develop MATLAB behavioral transmitter
+- [x] Implement PAM4 receiver and decoder
+- [x] Model channel bandwidth limitations and AWGN
+- [x] Generate comparative eye diagrams
+- [x] Establish baseline BER and SER performance
 - [ ] Establish automated verification tests
-- [ ] Model channel impairments
-- [ ] Generate eye diagrams
-- [ ] Characterize bit error rate
+- [ ] Characterize BER across operating conditions
 - [ ] Implement adaptive threshold calibration
 - [ ] Perform Monte Carlo analysis
 - [ ] Develop SystemVerilog implementation
@@ -121,11 +151,6 @@ operating frequency of the transistor-level implementation.
 | SystemVerilog | Digital design and verification |
 | Cadence Virtuoso | Analog integrated circuit design |
 | Git | Version control |
-
-## Results
-
-Experimental results and performance comparisons will be
-documented as each development milestone is completed.
 
 ## Engineering Documentation
 
