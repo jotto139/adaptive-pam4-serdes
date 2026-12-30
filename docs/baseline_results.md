@@ -33,7 +33,7 @@ decision accuracy.
 
 ## 3. Transmitter Verification
 
-![PAM4 Transmitter](../../results/figures/baseline/transmitter.png)
+![PAM4 Transmitter](../../results/figures/Baseline/transmitter.png)
 
 The transmitter generates four discrete voltage levels
 using Gray-coded PAM4 modulation. Each symbol occupies
@@ -44,7 +44,7 @@ voltage transitions.
 
 ## 4. Channel Characterization
 
-![Channel Characterization](../../results/figures/baseline/channel_characterization.png)
+![Channel Characterization](../../results/figures/Baseline/channel_characterization.png)
 
 The first-order low-pass channel introduces finite rise
 and fall times, resulting in incomplete voltage settling
@@ -60,7 +60,7 @@ disturbances at the receiver input.
 
 ## 5. Receiver Sampling
 
-![Receiver Sampling](../../results/figures/baseline/receiver_sampling.png)
+![Receiver Sampling](../../results/figures/Baseline/receiver_sampling.png)
 
 The receiver samples the incoming waveform at 0.90 UI
 using three fixed decision thresholds.
