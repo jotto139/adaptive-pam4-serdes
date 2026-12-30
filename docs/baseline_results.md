@@ -189,7 +189,6 @@ operating conditions.
 ## 9. Further Investigation
 
 - Independent characterization of channel loss and AWGN
-- Eye diagram generation and analysis
 - BER versus sampling phase
 - BER versus channel bandwidth
 - BER versus noise standard deviation
