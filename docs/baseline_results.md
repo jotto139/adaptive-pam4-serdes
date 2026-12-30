@@ -198,7 +198,7 @@ operating conditions.
 
 ## 10. Reproducibility
 
-Execute [main.m](../../matlab/main.m) from the MATLAB
+Execute [main.m](/matlab/main.m) from the MATLAB
 source directory using the parameters listed above.
 
 The ideal link configuration bypasses channel filtering
@@ -210,5 +210,5 @@ and noise-corrupted waveform to the receiver.
 
 ## Related Documentation
 
-- [Design Decisions](../design_decisions.md)
-- [Project Overview](../../README.md)
+- [Design Decisions](/docs/design_decisions.md)
+- [Project Overview](/README.md)
